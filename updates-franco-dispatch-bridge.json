@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "franco-dispatch-bridge@francofleetservices.com": {
+      "updates": [
+        {
+          "version": "1.0.6",
+          "update_link": "https://felipea-sup.github.io/Franco-Extensions/franco-dispatch-bridge-1.0.6.xpi",
+          "update_hash": "sha256:b0d966143b88340f4a11c1656a1d97d61f2979bb4b1f96bd175fc191ddf50002"
+        }
+      ]
+    }
+  }
+}

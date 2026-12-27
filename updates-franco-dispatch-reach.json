@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "franco-dispatch-reach@francofleetservices.com": {
+      "updates": [
+        {
+          "version": "1.0.3",
+          "update_link": "https://felipea-sup.github.io/Franco-Extensions/franco-dispatch-reach-1.0.3.xpi",
+          "update_hash": "sha256:c760fbe49ece18344612114cf5d1f16c50a7a3f65d8d5b4fe230e119662afde3"
+        }
+      ]
+    }
+  }
+}

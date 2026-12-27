@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "franco-dispatch-fusion@francofleetservices.com": {
+      "updates": [
+        {
+          "version": "1.0.3",
+          "update_link": "https://felipea-sup.github.io/Franco-Extensions/franco-dispatch-fusion-1.0.3.xpi",
+          "update_hash": "sha256:a577a98fa5cfbadfca4e5348e838a12d26c952de3ab4e4bb503fc4e8e373f232"
+        }
+      ]
+    }
+  }
+}
