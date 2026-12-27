@@ -3,9 +3,9 @@
     "franco-dispatch-bridge@francofleetservices.com": {
       "updates": [
         {
-          "version": "1.0.7",
-          "update_link": "https://felipea-sup.github.io/Franco-Extensions/franco-dispatch-bridge-1.0.7.xpi",
-          "update_hash": "sha256:5d75747efca801a0d12f92a27e1e42b265be295898a774069faae03c3b8fbbf0"
+          "version": "1.0.8",
+          "update_link": "https://felipea-sup.github.io/Franco-Extensions/franco-dispatch-bridge-1.0.8.xpi",
+          "update_hash": "sha256:076b447bbe075d2a01d889a09ed0b028156e20a8cd8e8f42fa2e91a7512cbffe"
         }
       ]
     }
